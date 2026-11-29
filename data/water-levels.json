@@ -6,8 +6,8 @@
       "status": "available",
       "stationName": "三峡水库上游水位",
       "samplePolicy": "每日一个页面汇总值；展示时以最新可获得记录日为锚点",
-      "latestAvailableDate": "2026-10-05",
-      "lastCheckedAt": "2026-11-28T08:55:27Z",
+      "latestAvailableDate": "2026-10-31",
+      "lastCheckedAt": "2026-11-29T08:48:54Z",
       "records": [
         {
           "date": "2025-05-08",
@@ -3098,6 +3098,162 @@
           "levelM": 170.96,
           "sourceId": "sanxiatansuo-waterlist",
           "observationType": "第三方页面每日汇总值"
+        },
+        {
+          "date": "2026-10-06",
+          "levelM": 171.51,
+          "sourceId": "sanxiatansuo-waterlist",
+          "observationType": "第三方页面每日汇总值"
+        },
+        {
+          "date": "2026-10-07",
+          "levelM": 171.9,
+          "sourceId": "sanxiatansuo-waterlist",
+          "observationType": "第三方页面每日汇总值"
+        },
+        {
+          "date": "2026-10-08",
+          "levelM": 172.25,
+          "sourceId": "sanxiatansuo-waterlist",
+          "observationType": "第三方页面每日汇总值"
+        },
+        {
+          "date": "2026-10-09",
+          "levelM": 172.61,
+          "sourceId": "sanxiatansuo-waterlist",
+          "observationType": "第三方页面每日汇总值"
+        },
+        {
+          "date": "2026-10-10",
+          "levelM": 172.86,
+          "sourceId": "sanxiatansuo-waterlist",
+          "observationType": "第三方页面每日汇总值"
+        },
+        {
+          "date": "2026-10-11",
+          "levelM": 172.99,
+          "sourceId": "sanxiatansuo-waterlist",
+          "observationType": "第三方页面每日汇总值"
+        },
+        {
+          "date": "2026-10-12",
+          "levelM": 173.01,
+          "sourceId": "sanxiatansuo-waterlist",
+          "observationType": "第三方页面每日汇总值"
+        },
+        {
+          "date": "2026-10-13",
+          "levelM": 173.04,
+          "sourceId": "sanxiatansuo-waterlist",
+          "observationType": "第三方页面每日汇总值"
+        },
+        {
+          "date": "2026-10-14",
+          "levelM": 172.97,
+          "sourceId": "sanxiatansuo-waterlist",
+          "observationType": "第三方页面每日汇总值"
+        },
+        {
+          "date": "2026-10-15",
+          "levelM": 172.96,
+          "sourceId": "sanxiatansuo-waterlist",
+          "observationType": "第三方页面每日汇总值"
+        },
+        {
+          "date": "2026-10-16",
+          "levelM": 172.85,
+          "sourceId": "sanxiatansuo-waterlist",
+          "observationType": "第三方页面每日汇总值"
+        },
+        {
+          "date": "2026-10-17",
+          "levelM": 172.88,
+          "sourceId": "sanxiatansuo-waterlist",
+          "observationType": "第三方页面每日汇总值"
+        },
+        {
+          "date": "2026-10-18",
+          "levelM": 173.33,
+          "sourceId": "sanxiatansuo-waterlist",
+          "observationType": "第三方页面每日汇总值"
+        },
+        {
+          "date": "2026-10-19",
+          "levelM": 173.6,
+          "sourceId": "sanxiatansuo-waterlist",
+          "observationType": "第三方页面每日汇总值"
+        },
+        {
+          "date": "2026-10-20",
+          "levelM": 174.18,
+          "sourceId": "sanxiatansuo-waterlist",
+          "observationType": "第三方页面每日汇总值"
+        },
+        {
+          "date": "2026-10-21",
+          "levelM": 174.56,
+          "sourceId": "sanxiatansuo-waterlist",
+          "observationType": "第三方页面每日汇总值"
+        },
+        {
+          "date": "2026-10-22",
+          "levelM": 174.86,
+          "sourceId": "sanxiatansuo-waterlist",
+          "observationType": "第三方页面每日汇总值"
+        },
+        {
+          "date": "2026-10-23",
+          "levelM": 174.77,
+          "sourceId": "sanxiatansuo-waterlist",
+          "observationType": "第三方页面每日汇总值"
+        },
+        {
+          "date": "2026-10-24",
+          "levelM": 174.46,
+          "sourceId": "sanxiatansuo-waterlist",
+          "observationType": "第三方页面每日汇总值"
+        },
+        {
+          "date": "2026-10-25",
+          "levelM": 174.1,
+          "sourceId": "sanxiatansuo-waterlist",
+          "observationType": "第三方页面每日汇总值"
+        },
+        {
+          "date": "2026-10-26",
+          "levelM": 173.86,
+          "sourceId": "sanxiatansuo-waterlist",
+          "observationType": "第三方页面每日汇总值"
+        },
+        {
+          "date": "2026-10-27",
+          "levelM": 173.58,
+          "sourceId": "sanxiatansuo-waterlist",
+          "observationType": "第三方页面每日汇总值"
+        },
+        {
+          "date": "2026-10-28",
+          "levelM": 173.28,
+          "sourceId": "sanxiatansuo-waterlist",
+          "observationType": "第三方页面每日汇总值"
+        },
+        {
+          "date": "2026-10-29",
+          "levelM": 173.19,
+          "sourceId": "sanxiatansuo-waterlist",
+          "observationType": "第三方页面每日汇总值"
+        },
+        {
+          "date": "2026-10-30",
+          "levelM": 173.05,
+          "sourceId": "sanxiatansuo-waterlist",
+          "observationType": "第三方页面每日汇总值"
+        },
+        {
+          "date": "2026-10-31",
+          "levelM": 172.89,
+          "sourceId": "sanxiatansuo-waterlist",
+          "observationType": "第三方页面每日汇总值"
         }
       ],
       "monthlyRecords": [
@@ -3222,15 +3378,15 @@
         },
         {
           "month": "2026-10",
-          "date": "2026-10-05",
-          "levelM": 170.96,
+          "date": "2026-10-31",
+          "levelM": 172.89,
           "sourceId": "sanxiatansuo-waterlist",
           "observationType": "月内最后一个可核验日值"
         }
       ]
     }
   },
-  "generatedAt": "2026-11-28T08:55:27Z",
+  "generatedAt": "2026-11-29T08:48:54Z",
   "sources": {
     "sanxiatansuo-waterlist": {
       "title": "三峡探索·水情信息",
@@ -3238,7 +3394,7 @@
       "tier": "第三方汇总",
       "licence": "页面未声明开放数据许可",
       "note": "记录不可视为官方发布值；页面提供三峡上游水位日记录。",
-      "retrievedAt": "2026-11-28T08:55:27Z"
+      "retrievedAt": "2026-11-29T08:48:54Z"
     },
     "cjh-official-reference": {
       "title": "长江水文网·实时水情",
