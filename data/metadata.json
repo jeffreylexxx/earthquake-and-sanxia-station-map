@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-06T02:22:22Z",
+  "updatedAt": "2026-12-06T08:54:39Z",
   "damCount": 41,
   "earthquakeCount": 619,
   "recent30DayCount": 3,
   "geohazardCount": 11,
   "rolling10YearGeohazardCount": 11,
   "waterLevelRecordCount": 541,
-  "waterLevelUpdatedAt": "2026-12-05T09:07:37Z",
+  "waterLevelUpdatedAt": "2026-12-06T08:54:39Z",
   "note": "地震、水位及地质灾害记录永久保留；地质灾害默认显示滚动十年，缺失受灾面积与水位不推算。"
 }
