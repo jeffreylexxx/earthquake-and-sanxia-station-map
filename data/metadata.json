@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-19T06:15:19Z",
+  "updatedAt": "2026-12-19T23:54:02Z",
   "damCount": 41,
   "earthquakeCount": 619,
-  "recent30DayCount": 2,
+  "recent30DayCount": 1,
   "geohazardCount": 11,
   "rolling10YearGeohazardCount": 11,
   "waterLevelRecordCount": 542,
